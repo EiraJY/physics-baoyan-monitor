@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16T20:51:29+08:00",
+  "run_at": "2026-12-17T15:42:49+08:00",
   "schools_checked": 53,
   "institutions_checked": 53,
   "candidates_kept": 60,
@@ -7,10 +7,10 @@
   "errors": [
     "classification 北京大学｜物理学院（含天文学、粒子物理与核物理等方向）: 已处理27个招生简章候选，但均未通过院系标题/年份/专业筛选",
     "discovery 清华大学｜物理系: 未发现招生简章详情页；seed=1 search=0 embedded=0",
-    "seed https://www.phys.ruc.edu.cn/: SSLError: HTTPSConnectionPool(host='www.phys.ruc.edu.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)')))",
     "seed https://www.phys.ruc.edu.cn/info/1055/2892.htm: SSLError: HTTPSConnectionPool(host='www.phys.ruc.edu.cn', port=443): Max retries exceeded with url: /info/1055/2892.htm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)')))",
+    "seed https://www.phys.ruc.edu.cn/: SSLError: HTTPSConnectionPool(host='www.phys.ruc.edu.cn', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)')))",
     "seed https://www.phys.ruc.edu.cn/info/1055/: SSLError: HTTPSConnectionPool(host='www.phys.ruc.edu.cn', port=443): Max retries exceeded with url: /info/1055/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)')))",
-    "https://www.phys.ruc.edu.cn/info/1055/2892.htm: SSLError: HTTPSConnectionPool(host='www.phys.ruc.edu.cn', port=443): Max retries exceeded with url: /info/1055/2892.htm (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)')))",
+    "https://www.phys.ruc.edu.cn/info/1055/2892.htm: ConnectionError: HTTPSConnectionPool(host='www.phys.ruc.edu.cn', port=443): Max retries exceeded with url: /info/1055/2892.htm (Caused by NewConnectionError(\"HTTPSConnection(host='www.phys.ruc.edu.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
     "classification 中国人民大学｜物理学院: 已处理1个招生简章候选，但均未通过院系标题/年份/专业筛选",
     "seed https://yzb.buaa.edu.cn/info/1002/: HTTPError: 404 Client Error: Not Found for url: https://yzb.buaa.edu.cn/info/1002/",
     "classification 北京航空航天大学｜物理学院: 已处理28个招生简章候选，但均未通过院系标题/年份/专业筛选",
@@ -54,7 +54,6 @@
     "classification 重庆大学｜物理学院: 已处理36个招生简章候选，但均未通过院系标题/年份/专业筛选",
     "classification 西北农林科技大学｜理学院: 已处理48个招生简章候选，但均未通过院系标题/年份/专业筛选",
     "discovery 中国科学院大学物理科学学院｜物理科学学院: 未发现招生简章详情页；seed=3 search=0 embedded=0",
-    "seed https://ictp-ap.ucas.ac.cn/index.php/zh/zszpa: ConnectionError: HTTPSConnectionPool(host='ictp-ap.ucas.ac.cn', port=443): Max retries exceeded with url: /index.php/zh/zszpa (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='ictp-ap.ucas.ac.cn', port=443): Read timed out. (read timeout=15)\"))",
     "discovery 中国科学院大学国际理论物理中心（亚太地区）｜ICTP-AP: 未发现招生简章详情页；seed=3 search=0 embedded=0",
     "classification 中国科学院上海天文台｜研究生部/招生信息: 已处理80个招生简章候选，但均未通过院系标题/年份/专业筛选",
     "seed https://www.pmo.cas.cn/gs/zs/xly/: SSLError: HTTPSConnectionPool(host='www.pmo.cas.cn', port=443): Max retries exceeded with url: /gs/zs/xly/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)')))",
@@ -559,7 +558,7 @@
       "direct_count": 0,
       "search_candidates": 0,
       "embedded_details": 0,
-      "candidate_details": 33
+      "candidate_details": 34
     },
     {
       "school": "西北工业大学",
@@ -645,7 +644,7 @@
       "unit_id": "",
       "institution_type": "国科大培养单位",
       "found": 0,
-      "errors": 2,
+      "errors": 1,
       "seed_count": 3,
       "direct_count": 0,
       "search_candidates": 0,
